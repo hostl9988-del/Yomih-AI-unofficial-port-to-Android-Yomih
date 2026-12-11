@@ -1,0 +1,37 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Java and Kotlin
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Android release artifacts
+*.apk
+*.aab
+*.ap_
+
+# Environment and secrets
+.env
+.env.*
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+*.swp
