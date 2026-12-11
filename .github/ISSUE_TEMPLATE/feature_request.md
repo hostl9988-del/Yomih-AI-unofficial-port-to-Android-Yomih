@@ -1,7 +1,7 @@
 ---
 name: Sugerir uma melhoria
 about: Proponha uma funcionalidade ou aprimoramento
- title: "[Sugestão] "
+title: "[Sugestão] "
 labels: enhancement
 ---
 
