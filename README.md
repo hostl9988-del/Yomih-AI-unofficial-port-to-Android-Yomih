@@ -1,49 +1,48 @@
 # Yomih AI — port não oficial para Android
 
-Repositório comunitário para organizar informações, contribuições e a distribuição do port não oficial do Yomih para Android.
+Este repositório reúne informações, instruções e arquivos de distribuição do port comunitário do Yomih AI para Android.
 
-> Projeto comunitário e não oficial. Este repositório não representa, não é afiliado nem endossado pelos criadores do Yomih, do mod original ou de conteúdos relacionados.
+> **Aviso:** este é um projeto comunitário e não oficial. Ele não é afiliado nem endossado pelos criadores do Yomi Hustle, do mod original ou de conteúdos relacionados.
 
-## Navegação rápida
+**English:** [Read this page in English](README.en.md).
 
-- [Baixar o ZIP mantido neste repositório](YomihAI.zip)
-- [Releases e versões](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases)
-- [Issues e sugestões](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues)
-- [Como contribuir](CONTRIBUTING.md)
-- [Licença](LICENSE)
+## Navegação
 
-## Downloads
+- [Instalar e configurar o mod](#instalação-no-android)
+- [Baixar a versão mais recente](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases/latest)
+- [Baixar o pacote deste repositório](YomihAI.zip)
+- [Contribuir com o projeto](CONTRIBUTING.md)
+- [Consultar a licença](LICENSE)
 
-O arquivo `YomihAI.zip` continua versionado no repositório e não é alterado pelo processo de publicação. Quando uma versão for publicada, o mesmo arquivo será anexado automaticamente à respectiva [Release](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases).
+## Instalação no Android
 
-## Publicar uma versão
+1. Baixe o arquivo `YomihAI.zip` na página de [Releases](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases/latest) ou neste repositório.
+2. Extraia o ZIP usando o gerenciador de arquivos do Android.
+3. Copie a pasta `YomihAI` extraída para:
 
-Envie uma tag começando com `v` para criar uma Release automaticamente. O workflow publica o ZIP existente na tag, sem reconstruir ou modificar seu conteúdo:
+   ```text
+   Android/media/ivysly.hustle/YourOnlyMoveIsHUSTLE/mods/
+   ```
 
-```bash
-git tag v1.0.0
-git push origin v1.0.0
-```
+   Se a pasta `mods` ainda não existir, crie-a. Ao terminar, confirme que os arquivos do mod estão dentro de `mods/YomihAI/` — por exemplo, `mods/YomihAI/ModMain.gd` e `mods/YomihAI/_metadata`. Não deixe a pasta `YomihAI` duplicada ou aninhada dentro de outra pasta `YomihAI`.
+4. Abra o jogo e, no menu de **Singleplayer**, selecione **Options**.
+5. Abra **Mod Options**, procure **Yomi** e ajuste as opções do mod.
 
-## Status do projeto
+## Downloads e versões
 
-O repositório está em organização. Consulte as [Issues](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues) para acompanhar problemas e sugestões.
+O arquivo `YomihAI.zip` permanece versionado neste repositório. As versões publicadas também ficam disponíveis na página de [Releases](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases). Confira as notas da versão antes de atualizar.
 
-## Contribuindo
+## Contribuições
 
-Contribuições são bem-vindas. Antes de enviar alterações:
-
-1. leia o [guia de contribuição](CONTRIBUTING.md);
-2. verifique se a mudança já não está sendo discutida;
-3. mantenha as alterações organizadas e documente mudanças relevantes.
+Sugestões, relatos de problemas e contribuições são bem-vindos. Antes de enviar uma alteração, consulte o [guia de contribuição](CONTRIBUTING.md) e verifique se o assunto já está sendo discutido nas [Issues](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues).
 
 ## Avisos
 
-- use por sua conta e risco;
-- não inclua tokens, senhas, chaves privadas ou dados pessoais;
-- respeite os direitos autorais e os termos dos projetos originais;
-- não distribua versões modificadas de forma indevida.
+- A instalação e o uso são por sua conta e risco.
+- Não compartilhe tokens, senhas, chaves privadas ou dados pessoais.
+- Respeite os direitos autorais e os termos dos projetos originais.
+- Não redistribua versões modificadas sem autorização.
 
 ## Licença
 
-Este repositório está disponibilizado sob a licença [MIT](LICENSE).
+O conteúdo deste repositório está disponibilizado sob a licença [MIT](LICENSE), respeitados os direitos dos projetos e conteúdos de terceiros.

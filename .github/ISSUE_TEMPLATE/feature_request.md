@@ -1,18 +1,18 @@
 ---
 name: Sugerir uma melhoria
-about: Proponha uma nova funcionalidade ou melhoria
-title: "[Sugestão] "
+about: Proponha uma funcionalidade ou aprimoramento
+ title: "[Sugestão] "
 labels: enhancement
 ---
 
-## Sugestão
+## Ideia
 
-Descreva a ideia.
+Descreva a funcionalidade ou melhoria que você gostaria de ver.
 
-## Motivação
+## Motivo
 
-Por que essa melhoria seria útil?
+Que problema ela resolveria ou como ajudaria quem usa o projeto?
 
-## Solução proposta
+## Proposta
 
-Explique como a funcionalidade poderia funcionar.
+Se tiver uma ideia de implementação ou funcionamento, explique aqui.

@@ -1,36 +1,38 @@
 # Guia de contribuição
 
-Obrigado por ajudar a melhorar o Yomih AI para Android.
+Obrigado por contribuir com o port comunitário do Yomih AI para Android.
+
+> **English:** [Read this guide in English](CONTRIBUTING.en.md).
 
 ## Antes de começar
 
-- procure issues abertas para evitar trabalho duplicado;
-- descreva claramente o problema ou a funcionalidade;
-- não envie chaves, credenciais, dados pessoais ou arquivos privados;
-- respeite a licença MIT e os direitos dos projetos de origem.
+- Consulte as [Issues abertas](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues) para evitar duplicar uma discussão ou trabalho existente.
+- Explique com clareza o problema que deseja resolver ou a melhoria que propõe.
+- Nunca envie tokens, senhas, credenciais, dados pessoais ou arquivos privados.
+- Respeite a licença MIT e os direitos dos projetos de origem.
 
-## Sugerir uma alteração
+## Relatar um problema ou sugerir uma melhoria
 
-1. abra uma issue com um título objetivo;
-2. informe o comportamento atual e o comportamento esperado;
-3. quando aplicável, inclua modelo do celular, versão do Android e logs;
-4. aguarde uma confirmação antes de iniciar mudanças grandes.
+1. Abra uma Issue usando o modelo apropriado.
+2. Descreva o comportamento atual e o resultado esperado; inclua passos para reproduzir o problema quando aplicável.
+3. Se for relevante, informe o modelo do dispositivo, a versão do Android e a versão do aplicativo.
+4. Para mudanças grandes, converse sobre a abordagem na Issue antes de começar a implementação.
 
-## Enviar código
+## Enviar uma alteração
 
-1. crie uma branch a partir da `main`;
-2. faça alterações pequenas e relacionadas;
-3. mantenha nomes e comentários claros;
-4. teste a alteração antes de abrir o Pull Request;
-5. descreva o que mudou e como ela foi validada.
+1. Crie uma branch a partir de `main`.
+2. Mantenha cada alteração pequena e focada em um único objetivo.
+3. Use nomes claros e documente decisões que não sejam óbvias.
+4. Teste as alterações antes de abrir um Pull Request e informe o que foi testado.
+5. No Pull Request, explique o contexto, a solução e qualquer impacto para quem usa o projeto.
 
-Exemplo de fluxo:
+Exemplo de fluxo de trabalho:
 
 ```bash
 git switch -c minha-melhoria
 git add .
-git commit -m "Melhora compatibilidade com Android"
+git commit -m "Melhora a compatibilidade com Android"
 git push origin minha-melhoria
 ```
 
-Pull Requests devem incluir contexto suficiente para revisão e, quando possível, capturas de tela ou vídeos de mudanças visuais.
+Capturas de tela ou vídeos podem ajudar na revisão de alterações visuais, mas não inclua informações pessoais ou sensíveis.

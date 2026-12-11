@@ -1,26 +1,26 @@
 ---
 name: Relatar um problema
-about: Informe um bug ou comportamento inesperado
+about: Informe um erro ou comportamento inesperado
 title: "[Bug] "
 labels: bug
 ---
 
-## Descrição
+## Descrição do problema
 
-Descreva o problema.
+Explique o que aconteceu e, se possível, inclua uma mensagem de erro.
 
 ## Como reproduzir
 
-1. Abra...
-2. Toque em...
-3. Observe...
+1. Informe a primeira etapa.
+2. Informe a próxima etapa.
+3. Descreva o resultado observado.
 
-## Comportamento esperado
+## Resultado esperado
 
-Descreva o resultado esperado.
+Explique o que deveria ter acontecido.
 
 ## Ambiente
 
-- Modelo do celular:
+- Modelo do dispositivo:
 - Versão do Android:
-- Versão do aplicativo:
+- Versão do aplicativo/mod:
