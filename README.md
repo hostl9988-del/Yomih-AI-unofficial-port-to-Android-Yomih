@@ -3,13 +3,13 @@
 [![Licença MIT](https://img.shields.io/badge/licença-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)](#status-do-projeto)
 
-Projeto brasileiro que adapta o Yomih para dispositivos Android e recria o mod inspirado no **Super Scary Skeleton** para o novo Yomih mobile.
+Projeto brasileiro realizado por um porter que adapta o Yomih para dispositivos Android e traz o conteúdo inspirado no **Super Scary Skeleton** para o novo Yomih mobile.
 
-> Este é um projeto comunitário e não oficial. Não é afiliado, endossado ou mantido pelos desenvolvedores oficiais do Yomih.
+> Este é um projeto comunitário e não oficial. Sou apenas o porter responsável pela adaptação para Android e não sou o criador nem o dono oficial do mod original, do Yomih ou do conteúdo relacionado a eles. Este projeto não é afiliado, endossado ou mantido pelos seus desenvolvedores oficiais.
 
 ## Sobre
 
-O objetivo deste repositório é reunir o código e a documentação do port para Android, com atenção especial a:
+O objetivo deste repositório é reunir o código e a documentação da adaptação para Android, com atenção especial a:
 
 - compatibilidade com diferentes versões do Android;
 - desempenho em celulares de entrada;
