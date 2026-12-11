@@ -1,30 +1,33 @@
-# Yomih AI — Port não oficial para Android
+# Yomih AI — port não oficial para Android
 
-[![Licença MIT](https://img.shields.io/badge/licença-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)](#status-do-projeto)
+Repositório comunitário para organizar informações, contribuições e a distribuição do port não oficial do Yomih para Android.
 
-Projeto brasileiro realizado por um porter que adapta o Yomih para dispositivos Android e traz o conteúdo inspirado no **Super Scary Skeleton** para o novo Yomih mobile.
+> Projeto comunitário e não oficial. Este repositório não representa, não é afiliado nem endossado pelos criadores do Yomih, do mod original ou de conteúdos relacionados.
 
-> Este é um projeto comunitário e não oficial. Sou apenas o porter responsável pela adaptação para Android e não sou o criador nem o dono oficial do mod original, do Yomih ou do conteúdo relacionado a eles. Este projeto não é afiliado, endossado ou mantido pelos seus desenvolvedores oficiais.
+## Navegação rápida
 
-## Sobre
+- [Baixar o ZIP mantido neste repositório](YomihAI.zip)
+- [Releases e versões](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases)
+- [Issues e sugestões](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues)
+- [Como contribuir](CONTRIBUTING.md)
+- [Licença](LICENSE)
 
-O objetivo deste repositório é reunir o código e a documentação da adaptação para Android, com atenção especial a:
+## Downloads
 
-- compatibilidade com diferentes versões do Android;
-- desempenho em celulares de entrada;
-- recriação fiel da experiência do mod;
-- melhorias de estabilidade e qualidade.
+O arquivo `YomihAI.zip` continua versionado no repositório e não é alterado pelo processo de publicação. Quando uma versão for publicada, o mesmo arquivo será anexado automaticamente à respectiva [Release](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/releases).
+
+## Publicar uma versão
+
+Envie uma tag começando com `v` para criar uma Release automaticamente. O workflow publica o ZIP existente na tag, sem reconstruir ou modificar seu conteúdo:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
 
 ## Status do projeto
 
-O projeto está em fase inicial. As fontes e os requisitos técnicos ainda estão sendo organizados neste repositório.
-
-## Como acompanhar
-
-- consulte a aba **Issues** para sugestões e problemas conhecidos;
-- acompanhe os **commits** e novas versões pelo repositório;
-- envie um Pull Request para colaborar.
+O repositório está em organização. Consulte as [Issues](https://github.com/hostl9988-del/Yomih-AI-unofficial-port-to-Android-Yomih/issues) para acompanhar problemas e sugestões.
 
 ## Contribuindo
 
@@ -32,7 +35,7 @@ Contribuições são bem-vindas. Antes de enviar alterações:
 
 1. leia o [guia de contribuição](CONTRIBUTING.md);
 2. verifique se a mudança já não está sendo discutida;
-3. mantenha o projeto organizado e documente novas funcionalidades.
+3. mantenha as alterações organizadas e documente mudanças relevantes.
 
 ## Avisos
 
@@ -43,4 +46,4 @@ Contribuições são bem-vindas. Antes de enviar alterações:
 
 ## Licença
 
-Este projeto está disponibilizado sob a licença [MIT](LICENSE).
+Este repositório está disponibilizado sob a licença [MIT](LICENSE).
