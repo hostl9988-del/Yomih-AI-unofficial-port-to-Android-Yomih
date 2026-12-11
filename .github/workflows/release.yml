@@ -1,0 +1,25 @@
+name: Publicar release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o conteúdo da tag
+        uses: actions/checkout@v4
+
+      - name: Validar arquivo ZIP
+        run: test -f YomihAI.zip
+
+      - name: Criar release com o ZIP existente
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: gh release create "$TAG_NAME" YomihAI.zip --title "$TAG_NAME" --generate-notes
